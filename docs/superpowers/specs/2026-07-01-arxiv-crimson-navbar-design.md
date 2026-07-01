@@ -13,6 +13,7 @@ Included:
 - Chrome Manifest V3 extension.
 - Styling for `https://arxiv.org/*` HTML pages, including home, search, listing, and abstract pages.
 - Automatic crimson styling when enabled.
+- The classic white arXiv logo supplied by the user, bundled with the extension.
 - Toolbar popup with an enabled/disabled toggle.
 - Persistent preference using Chrome extension storage.
 
@@ -40,6 +41,7 @@ Files:
 
 - `manifest.json`: Manifest V3 metadata, arXiv host match pattern, content scripts, stylesheet, storage permission, and popup action.
 - `content.js`: Enables or disables the root class based on `chrome.storage.sync`.
+- `assets/arxiv-logo-classic.svg`: Local copy of the supplied classic white arXiv logo.
 - `styles.css`: Crimson navbar/header overrides scoped behind the root class.
 - `popup.html`: Compact toolbar UI.
 - `popup.css`: Popup layout and toggle styling.
@@ -52,7 +54,8 @@ Default behavior:
 
 - On arXiv HTML pages, the extension starts enabled unless the user has explicitly turned it off.
 - When enabled, the page root receives `arxiv-crimson-enabled`.
-- When disabled, that class is removed and arXiv's current styling remains visible.
+- When enabled, the current header logo is replaced with the bundled classic logo.
+- When disabled, that class is removed, the original logo source is restored, and arXiv's current styling remains visible.
 
 Popup behavior:
 
@@ -65,11 +68,13 @@ CSS behavior:
 - Selectors should target arXiv's top navigation and header surfaces conservatively.
 - Overrides should be scoped to `.arxiv-crimson-enabled` to avoid leaking into disabled state.
 - CSS should use `!important` only where needed to beat arXiv's own site styles.
+- The logo swap should target only the image within `.ds-site-header-logo` and preserve its original source for restoration.
 
 ## Error Handling
 
 - If storage reads fail or no preference exists, the extension treats the feature as enabled.
 - If a selector no longer matches due to future arXiv markup changes, the page remains usable; only the visual restoration may be incomplete.
+- If no matching logo image exists, the extension skips the logo swap without affecting the rest of the theme.
 - The extension does not modify page content or interfere with arXiv forms, search, submission links, or login flows.
 
 ## Testing
@@ -81,6 +86,7 @@ Manual verification:
 - Confirm the top navigation/header uses crimson when enabled.
 - Toggle the popup off and confirm the current arXiv styling returns.
 - Toggle back on and confirm crimson styling returns without reload.
+- Confirm the bundled classic white logo appears only while crimson mode is enabled.
 - Visit an abstract page such as `https://arxiv.org/abs/2401.00001` and confirm the same behavior.
 - Visit a PDF URL and confirm it is not targeted by the extension's intended HTML styling.
 
