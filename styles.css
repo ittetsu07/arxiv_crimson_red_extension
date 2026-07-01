@@ -5,6 +5,9 @@
 }
 
 :root.arxiv-crimson-enabled body > header,
+:root.arxiv-crimson-enabled .ds-site-header,
+:root.arxiv-crimson-enabled .ds-site-header-nav,
+:root.arxiv-crimson-enabled .ds-site-header-nav-toggle,
 :root.arxiv-crimson-enabled .header-breadcrumbs,
 :root.arxiv-crimson-enabled .mobile-header,
 :root.arxiv-crimson-enabled .desktop-header,
@@ -22,7 +25,17 @@
   border-color: var(--arxiv-crimson-dark) !important;
 }
 
+:root.arxiv-crimson-enabled .ds-site-header {
+  box-shadow: inset 0 -1px 0 var(--arxiv-crimson-dark) !important;
+}
+
+:root.arxiv-crimson-enabled .ds-site-header *,
+:root.arxiv-crimson-enabled .ds-site-header-nav-toggle {
+  color: var(--arxiv-crimson-link) !important;
+}
+
 :root.arxiv-crimson-enabled body > header a,
+:root.arxiv-crimson-enabled .ds-site-header a,
 :root.arxiv-crimson-enabled .header-breadcrumbs a,
 :root.arxiv-crimson-enabled .mobile-header a,
 :root.arxiv-crimson-enabled .desktop-header a,
@@ -35,6 +48,8 @@
 }
 
 :root.arxiv-crimson-enabled body > header a:hover,
+:root.arxiv-crimson-enabled .ds-site-header a:hover,
+:root.arxiv-crimson-enabled .ds-site-header-nav-toggle:hover,
 :root.arxiv-crimson-enabled .navbar a:hover,
 :root.arxiv-crimson-enabled nav[role="navigation"] a:hover,
 :root.arxiv-crimson-enabled header nav a:hover {
@@ -43,7 +58,12 @@
 }
 
 :root.arxiv-crimson-enabled body > header input,
+:root.arxiv-crimson-enabled .ds-site-header input,
 :root.arxiv-crimson-enabled header nav input,
 :root.arxiv-crimson-enabled .navbar input {
   border-color: var(--arxiv-crimson-dark) !important;
+}
+
+:root.arxiv-crimson-enabled .ds-site-header-divider {
+  background-color: rgba(255, 255, 255, 0.55) !important;
 }
