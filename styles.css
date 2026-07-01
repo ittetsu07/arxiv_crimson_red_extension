@@ -1,5 +1,5 @@
 :root.arxiv-crimson-enabled {
-  --arxiv-crimson: #b31b1b;
+  --arxiv-crimson: rgb(179, 27, 27);
   --arxiv-crimson-dark: #8f1515;
   --arxiv-crimson-link: #ffffff;
 }
@@ -66,4 +66,9 @@
 
 :root.arxiv-crimson-enabled .ds-site-header-divider {
   background-color: rgba(255, 255, 255, 0.55) !important;
+}
+
+:root.arxiv-crimson-enabled .ds-site-header-logo img,
+:root.arxiv-crimson-enabled .ds-site-header-logo svg {
+  filter: brightness(0) invert(1) !important;
 }
