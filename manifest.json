@@ -17,5 +17,11 @@
       "css": ["styles.css"],
       "run_at": "document_start"
     }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/arxiv-logo-classic.svg"],
+      "matches": ["https://arxiv.org/*"]
+    }
   ]
 }
