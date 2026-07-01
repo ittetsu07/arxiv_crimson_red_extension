@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 260px;
+  color: #1f1f1f;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.popup {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  color: #b31b1b;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+  color: #525252;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 38px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+input[type="checkbox"] {
+  width: 42px;
+  height: 24px;
+  margin: 0;
+  accent-color: #b31b1b;
+  cursor: pointer;
+}

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "arXiv Crimson Navbar",
+  "version": "0.1.0",
+  "description": "Restore arXiv's classic crimson navbar on HTML pages.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://arxiv.org/*"],
+  "action": {
+    "default_title": "arXiv Crimson Navbar",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://arxiv.org/*"],
+      "exclude_matches": ["https://arxiv.org/pdf/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

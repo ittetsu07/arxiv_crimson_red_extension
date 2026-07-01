@@ -1,0 +1,49 @@
+:root.arxiv-crimson-enabled {
+  --arxiv-crimson: #b31b1b;
+  --arxiv-crimson-dark: #8f1515;
+  --arxiv-crimson-link: #ffffff;
+}
+
+:root.arxiv-crimson-enabled body > header,
+:root.arxiv-crimson-enabled .header-breadcrumbs,
+:root.arxiv-crimson-enabled .mobile-header,
+:root.arxiv-crimson-enabled .desktop-header,
+:root.arxiv-crimson-enabled .navbar,
+:root.arxiv-crimson-enabled .navigation,
+:root.arxiv-crimson-enabled nav[role="navigation"],
+:root.arxiv-crimson-enabled header nav,
+:root.arxiv-crimson-enabled .tabs,
+:root.arxiv-crimson-enabled .is-dark,
+:root.arxiv-crimson-enabled .is-black,
+:root.arxiv-crimson-enabled .has-background-black,
+:root.arxiv-crimson-enabled .has-background-grey,
+:root.arxiv-crimson-enabled .has-background-grey-dark {
+  background-color: var(--arxiv-crimson) !important;
+  border-color: var(--arxiv-crimson-dark) !important;
+}
+
+:root.arxiv-crimson-enabled body > header a,
+:root.arxiv-crimson-enabled .header-breadcrumbs a,
+:root.arxiv-crimson-enabled .mobile-header a,
+:root.arxiv-crimson-enabled .desktop-header a,
+:root.arxiv-crimson-enabled .navbar a,
+:root.arxiv-crimson-enabled .navigation a,
+:root.arxiv-crimson-enabled nav[role="navigation"] a,
+:root.arxiv-crimson-enabled header nav a,
+:root.arxiv-crimson-enabled .tabs a {
+  color: var(--arxiv-crimson-link) !important;
+}
+
+:root.arxiv-crimson-enabled body > header a:hover,
+:root.arxiv-crimson-enabled .navbar a:hover,
+:root.arxiv-crimson-enabled nav[role="navigation"] a:hover,
+:root.arxiv-crimson-enabled header nav a:hover {
+  background-color: var(--arxiv-crimson-dark) !important;
+  color: var(--arxiv-crimson-link) !important;
+}
+
+:root.arxiv-crimson-enabled body > header input,
+:root.arxiv-crimson-enabled header nav input,
+:root.arxiv-crimson-enabled .navbar input {
+  border-color: var(--arxiv-crimson-dark) !important;
+}
